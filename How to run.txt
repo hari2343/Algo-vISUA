@@ -1,0 +1,53 @@
+🧩 Step 1: Extract the ZIP
+
+Locate VizALgo-master.zip in your Downloads folder.
+
+Right-click → Extract All (or use WinRAR/7-Zip).
+
+You’ll get a folder named VizALgo-master.
+
+🧰 Step 2: Open in VS Code
+
+Open Visual Studio Code.
+
+Go to File → Open Folder → select the extracted VizALgo-master folder.
+
+Wait for VS Code to index the project (you’ll see it in the Explorer sidebar).
+
+
+Step 3
+
+Fix Step-by-Step
+1. Delete old dependencies
+
+In your project folder (VizALgo-master\VizALgo-master), delete these if they exist:
+
+node_modules
+package-lock.json
+
+
+You can do it manually or via terminal:
+
+rmdir /s /q node_modules
+del package-lock.json
+
+
+Step 4 
+2. Reinstall dependencies cleanly
+
+Run:
+
+npm install
+
+
+This will reinstall react-scripts and all required packages.
+
+3. Start again
+
+After installation completes, run:
+
+npm start in terminal
+
+
+This should launch your React app at
+👉 http://localhost:3000
